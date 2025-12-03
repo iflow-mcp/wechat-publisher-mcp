@@ -1,5 +1,5 @@
 {
-  "name": "wechat-publisher-mcp",
+  "name": "@iflow-mcp/wechat-publisher-mcp",
   "version": "1.0.0",
   "description": "微信公众号自动发布MCP服务 - 支持任何AI工具调用，实现智能内容发布",
   "type": "module",
